@@ -1,0 +1,6 @@
+{
+  "name": "SubFlow",
+  "description": "Live caption translation browser extension and studio for watching YouTube movies with native-language subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
